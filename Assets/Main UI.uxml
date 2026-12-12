@@ -1,0 +1,22 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" authoring-id="-1165872441">
+    <ui:VisualElement style="flex-grow: 1; background-color: rgb(36, 35, 35); height: 2px;">
+        <ui:ScrollView style="border-left-color: rgb(142, 142, 142); border-top-color: rgb(142, 142, 142); border-right-color: rgb(142, 142, 142); border-bottom-color: rgb(142, 142, 142);">
+            <ui:TextField label="Namespace" placeholder-text="filler text" name="Namespace" style="color: rgb(255, 255, 255); border-bottom-left-radius: 25px; border-top-left-radius: 25px; border-top-right-radius: 25px; border-bottom-right-radius: 25px;"/>
+            <ui:TextField label="Class Name" placeholder-text="filler text" name="ClassName" style="color: rgb(255, 255, 255);"/>
+            <ui:VisualElement style="background-color: rgb(113, 113, 113); height: 2px;"/>
+            <ui:Toggle label="Uses Ammo&#10;" name="UsesAmmo" style="color: rgb(255, 255, 255);"/>
+            <ui:TextField label="Ammo" placeholder-text="filler text" name="Ammo" style="color: rgb(255, 255, 255);"/>
+            <ui:DropdownField label="Use Style" name="UseStyle" choices="Swing,Shoot,Guitar,Rapier,HoldUp,RaiseLamp" enabled="true" style="color: rgb(255, 255, 255);"/>
+            <ui:IntegerField label="Damage" value="42" name="Damage" style="color: rgb(255, 255, 255);"/>
+            <ui:Toggle label="No Melee? (For projectiles, if you dont know, leave true)" name="NoMelee" style="color: rgb(255, 255, 255);"/>
+            <ui:DropdownField label="Rarity" choices="Grey,White,Blue,Green,Orange,Light Red,Pink,Light Purple,Lime,Yellow,Cyan,Red,Purple" style="color: rgb(255, 255, 255);"/>
+            <ui:IntegerField label="Use Time (In game ticks)" value="42" name="UseTime" style="color: rgb(255, 255, 255);"/>
+            <ui:IntegerField label="Use Animation (In game ticks)" value="42" name="UseAnimation" style="color: rgb(255, 255, 255);"/>
+            <ui:TextField label="Use Sound" placeholder-text="filler text" name="UseSound" style="color: rgb(255, 255, 255);"/>
+            <ui:Toggle label="Has Projectile?" name="HasProjectile" style="color: rgb(255, 255, 255);"/>
+            <ui:TextField label="Projectile Name" placeholder-text="filler text" name="Shoot" style="color: rgb(255, 255, 255);"/>
+            <ui:Toggle label="No Use Graphic?" name="NoUseGraphic" style="color: rgb(255, 255, 255);"/>
+            <ui:Button text="Save/ex+port" name="submit"/>
+        </ui:ScrollView>
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,39 @@
+using Terraria;
+using Terraria.ID;
+using Terraria.ModLoader;
+using Microsoft.Xna.Framework;
+// [USINGS]
+
+namespace {{NAMESPACE}}{
+
+    public class {{CLASS_NAME}} : ModItem {
+        
+        override public void SetDefaults(){
+            
+            {{if ammo}}
+            Item.ammo = {{itemAmmo}};
+            {{end}}
+            Item.damage = {{damage}};
+            Item.rare = {{rarityID}};
+            Item.useTime = {{useTime}};
+            Item.useStyle = {{useStyle}};
+            Item.UseSound = {{useSound}};
+            Item.useAnimation = {{useAnimation}};
+            {{if projectile}}
+            Item.shootSpeed = {{shootSpeed}};
+            Item.shoot = {{projectile}};
+            {{end}}
+            Item.noMelee = {{noMelee}};
+            Item.noUseGraphic = {{noUseGraphic}};
+            
+
+        }
+
+        {{customLogic}}
+
+
+
+
+    }
+
+}
